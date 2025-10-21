@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background: black url(kepek/hatterem3.jpg);
+}
+.fejlec h1 {
+    border-bottom: 5px gray dotted;
+}
+h2 {
+    padding: 5px;
+    margin: 0;
+    
+}
+.menu ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: gray;
+    text-align: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    border-bottom: 2px solid black;
+}
+.menu li:hover{
+    background-color: brown;
+}
+.tartalom img {
+    width: 250px;
+    padding: 1px;
+    border: 2px gray dotted;
+}
+.bekezdes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 5px;
+    margin: 0px;
+    gap: 10px;
+}
+.bekezdes p {
+    margin: 0;
+}
+.tarolo {
+    width: 80%;
+    max-width: 700px;
+    background-color: rgb(77, 76, 76);
+    color:white;
+    margin: auto;
+    text-align: justify;
+    border: 2px solid black
+}
+a {
+    text-decoration: none;
+    color:white
+}
+a:hover {
+    color:black
+}
+@media screen and (max-width:600px) {
+    .bekezdes {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
